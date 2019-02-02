@@ -8,7 +8,6 @@ The VBT consists of a VBT Header, a BIOS Data Block (BDB) Header, and a number o
 The GFX driver parses the VBT during load. The relevant information is stored in GFX driver private data for ease of use, and the actual VBT is not read after that.
 
 ==EDID Structure==
-
 To understand better what is Video BIOS Table, reader should read the following document: Understanding EDID - Extended Display Identification Data.<ref name="Extended Display Identification Data">{{cite web|url=http://www.extron.com/company/article.aspx?id=uedid | title = Extended Display Identification Data}}</ref>
 
 Please, do note that EDID is implemented for DVI, HDMI, and DisplayPort (Present Time). Some very cheap monitors still (for cost saving) do not implement EDID standard (in which case VBT entries for such monitors are required).
@@ -18,10 +17,10 @@ As stated previously, VBT means Video BIOS Table. It's a 100% Intel specific tab
 
 There is no detailed public documentation, but as it's used by the Linux driver, at least the structure and some of the values are publicly "documented"<ref name="drm/i915 Intel GFX Driver">{{cite web|url=https://www.kernel.org/doc/html/latest/gpu/i915.html#video-bios-table-vbt | title = Video BIOS Table (VBT)}}</ref> Developers of the i915 Linux driver stated that they are not willing to support systems without a VBT. Most features of the i915 driver work without a VBT by chance. But anything board specific, like integrated panels in laptops, will likely not work. Windows won't even try to get things running without VBT.
 
-==VBT Legacy BIOS ([[Real mode|Real Mode]]) mode support==
+==VBT Legacy BIOS ([https://en.wikipedia.org/wiki/Real_mode Real Mode]) mode support==
 As far as legacy BIOS concerned, the context is placed in the x86 20bit Real Mode (8086 16bit CPU limitation, inherited from PC XT DOS design) of operation (below/up to first 1MB (20bit) address space). VBT is used with the legacy Video BIOS (vBIOS), which is placed as Option ROM at the address 0xC0000 (till maximal address 0xCFFFF), thus maximum size of 64KB. vBIOS is using legacy INT 10H for GFX low level operations.
 
-==VBT [[Unified Extensible Firmware Interface|UEFI]] (BIOS) mode support==
+==VBT [https://en.wikipedia.org/wiki/Unified_Extensible_Firmware_Interface Unified Extensible Firmware Interface] (BIOS) mode support==
 [http://www.uefi.org/sites/default/files/resources/UPFS11_P4_UEFI_GOP_AMD.pdf The GOP driver] is a replacement for legacy video BIOS and enables the use of UEFI pre-boot firmware without CSM. The GOP driver can be 32-bit, 64-bit, or IA-64 with no binary compatibility. UEFI pre-boot firmware architecture (32-/64-bit) must match the GOP driver architecture (32-/64-bit). The Intel Embedded Graphics Drivers' GOP driver can either be fast boot (speed optimized and platform specific) or generic (platform agnostic for selective platforms).
  
 Here is a quick comparison between GOP and video BIOS:
@@ -86,7 +85,7 @@ framebuffer (data in RAM) formats.
 {{Div col|colwidth=30em}}
 * [https://en.wikipedia.org/wiki/Video_BIOS Video BIOS]
 * [https://en.wikipedia.org/wiki/Real_mode Real Mode]
-* [https://en.wikipedia.org/wiki/Unified_Extensible_Firmware_Interface Unified Extensible Firmware Interface]
+* [https://en.wikipedia.org/wiki/Unified_Extensible_Firmware_Interface Unified Extensible Firmware Interface] (UEFI)
 * [https://en.wikipedia.org/wiki/Advanced_Configuration_and_Power_Interface Advanced Configuration and Power Interface] (ACPI)
 * [https://en.wikipedia.org/wiki/Open_Firmware Open Firmware]
 * [https://en.wikipedia.org/wiki/OpenBIOS OpenBIOS]
