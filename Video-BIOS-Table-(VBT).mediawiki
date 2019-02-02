@@ -87,14 +87,14 @@ framebuffer (data in RAM) formats.
 * [https://en.wikipedia.org/wiki/Video_BIOS Video BIOS]
 * [https://en.wikipedia.org/wiki/Real_mode Real Mode]
 * [https://en.wikipedia.org/wiki/Unified_Extensible_Firmware_Interface Unified Extensible Firmware Interface]
-* [https://en.wikipedia.org/wiki/Advanced_Configuration_and_Power_Interface Advanced Configuration and Power Interface]
+* [https://en.wikipedia.org/wiki/Advanced_Configuration_and_Power_Interface Advanced Configuration and Power Interface] (ACPI)
 * [https://en.wikipedia.org/wiki/Open_Firmware Open Firmware]
-* [[OpenBIOS]]
-* [[Platform Initialization Specification]]
-* [[System Management BIOS]] (SMBIOS)
-* [[System Management Mode]] (SMM)
-* [[coreboot]]
+* [https://en.wikipedia.org/wiki/OpenBIOS OpenBIOS]
+* [https://en.wikipedia.org/wiki/Platform_Initialization_Specification Platform Initialization Specification]
+* [https://en.wikipedia.org/wiki/System_Management_BIOS] (SMBIOS)
+* [https://en.wikipedia.org/wiki/System_Management_Mode System Management Mode] (SMM)
+* [https://en.wikipedia.org/wiki/Coreboot Coreboot]
 {{div col end}}
 
 {{DEFAULTSORT:Coreboot VBT}}
-[[Category:Graphics software]]
+[https://en.wikipedia.org/wiki/Category:Graphics_software Category:Graphics software]
