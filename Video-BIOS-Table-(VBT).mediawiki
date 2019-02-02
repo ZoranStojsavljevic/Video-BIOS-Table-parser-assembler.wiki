@@ -84,11 +84,11 @@ framebuffer (data in RAM) formats.
 ==See also==
 {{Portal|Computing}}
 {{Div col|colwidth=30em}}
-* [[Video BIOS]]
-* [[Real mode|Real Mode]]
-* [[Unified Extensible Firmware Interface|UEFI]]
-* [[Advanced Configuration and Power Interface]] (ACPI)
-* [[Open Firmware]]
+* [https://en.wikipedia.org/wiki/Video_BIOS Video BIOS]
+* [https://en.wikipedia.org/wiki/Real_mode Real Mode]
+* [https://en.wikipedia.org/wiki/Unified_Extensible_Firmware_Interface Unified Extensible Firmware Interface]
+* [https://en.wikipedia.org/wiki/Advanced_Configuration_and_Power_Interface Advanced Configuration and Power Interface]
+* [https://en.wikipedia.org/wiki/Open_Firmware Open Firmware]
 * [[OpenBIOS]]
 * [[Platform Initialization Specification]]
 * [[System Management BIOS]] (SMBIOS)
