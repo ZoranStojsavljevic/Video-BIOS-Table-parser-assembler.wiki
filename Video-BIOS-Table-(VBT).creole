@@ -41,6 +41,7 @@ VBT is also documented by intel-gpu-tools. There's intel_vbt_decode (former inte
 
 Here is the self-sufficient/standalone context in one single directory (done on Fedora 25 latest upgrades - author himself tested the tool in given context below), extracted from the following [https://cgit.freedesktop.org/xorg/app/intel-gpu-tools/tree/ web site]:
 <pre><nowiki>
+```
 [user@localhost intel-gpu-tools]$ gcc intel_vbt_decode.c intel_device_info.c -o vbt
 [user@localhost intel-gpu-tools]$ ls -al
 total 352
@@ -58,6 +59,7 @@ drwxrwxr-x. 4 user user   4096 Apr  8 07:32 ..
 -rw-rw-r--. 1 user user  54812 Apr  6 19:58 intel_vbt_decode.c
 -rwxrwxr-x. 1 user user  54928 Apr  8 07:33 vbt
 [user@localhost intel-gpu-tools]$
+```
 </nowiki></pre>
 
 With this Human Readable Interface dumper the following should be possible:
